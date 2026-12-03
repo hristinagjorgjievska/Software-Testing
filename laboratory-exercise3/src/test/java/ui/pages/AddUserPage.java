@@ -9,7 +9,6 @@ import ui.support.UserData;
 
 public final class AddUserPage extends UiPage {
 
-
     private static final By SAVE = By.cssSelector("button[type='submit']");
 
     private static final By CANCEL = By.xpath("//button[normalize-space()='Cancel']");

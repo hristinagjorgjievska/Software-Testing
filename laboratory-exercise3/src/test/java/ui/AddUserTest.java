@@ -56,7 +56,7 @@ class AddUserTest extends UserTestBase {
 
     @Test
     void rejectsDifferentConfirmPassword() {
-        UserData user = track(UserData.unique().withConfirmPassword("Other1234!"));
+        UserData user = track(UserData.unique().withConfirmPassword("DifferentPassword233215"));
         var form = UsersPage.open(webDriver, baseUrl).add().fill(user).submitInvalid();
 
         assertEquals("Passwords do not match", form.errorFor("Confirm Password"));

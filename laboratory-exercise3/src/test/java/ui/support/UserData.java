@@ -3,6 +3,7 @@ package ui.support;
 import java.util.UUID;
 
 public record UserData(String role, String status, String username, String password, String confirmPassword) {
+
     public static final String PREFIX = "233215";
 
     public static UserData unique(){

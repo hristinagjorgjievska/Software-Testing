@@ -17,7 +17,9 @@ public final class FormFields extends UiPage {
     //in the field with the given label, deletes with Backspace and types new text
     public void type(String label, String value){
         WebElement input = visible(By.xpath(group(label) + "//input"));
-        while (!input.getDomProperty("value").isEmpty()) input.sendKeys(Keys.BACK_SPACE);
+        while (!input.getDomProperty("value").isEmpty()){
+            input.sendKeys(Keys.BACK_SPACE);
+        }
         input.sendKeys(value);
     }
 
