@@ -1,0 +1,12 @@
+{
+  "name": "gorest-api-tests",
+  "private": true,
+  "version": "1.0.0",
+  "devDependencies": {
+    "newman": "6.2.1"
+  },
+  "scripts": {
+    "test": "newman run postman/GoRest_v3_API_tests.postman_collection.json -e postman/GoRest.postman_environment.json --env-var token=$GOREST_TOKEN --timeout-request 10000 -r cli,junit --reporter-junit-export reports/crud.xml",
+    "test:repeat": "newman run postman/GoRest_v3_API_tests.postman_collection.json -e postman/GoRest.postman_environment.json --env-var token=$GOREST_TOKEN -n 3 --timeout-request 10000"
+  }
+}
